@@ -15,6 +15,7 @@
     "lucide-react": "^0.477.0",
     "motion": "^12.23.11",
     "next": "^16.4.6 16.4.6",
+    "posthog-js": "^1.467.13",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
@@ -28,7 +29,8 @@
     "eslint-config-next": "^16.4.6 16.4.6",
     "postcss": "^8.5.3",
     "tailwindcss": "^4.1.15",
-    "typescript": "^5.8.0"
+    "typescript": "^5.8.0",
+    "wrangler": "^4.177.0"
   },
   "license": "Apache-2.0"
 }

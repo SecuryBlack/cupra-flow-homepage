@@ -32,7 +32,7 @@ export function CTASection() {
                 View on GitHub
               </Button>
             </a>
-            <a href="https://app.securyblack.com" target="_blank" rel="noopener noreferrer">
+            <a href="https://app.securyblack.com/?utm_source=cupraflow.dev&utm_medium=referral&utm_campaign=cupraflow_site&utm_content=cta" target="_blank" rel="noopener noreferrer">
               <Button variant="primary" size="lg" icon={<ArrowRight className="size-3.5" />}>
                 Explore SecuryBlack Cloud
               </Button>
