@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
 import { activeAgentConfig } from "@/config/agent.config";
+import { Analytics } from "@/components/Analytics";
+import { pageMetadata, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${activeAgentConfig.name} — ${activeAgentConfig.tagline}`,
-  description: activeAgentConfig.description,
-  icons: {
-    icon: [
-      { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico", sizes: "any" },
-    ],
+  ...pageMetadata(`${activeAgentConfig.name}: ${activeAgentConfig.tagline}`, activeAgentConfig.description, "/"),
+  metadataBase: new URL(SITE_URL),
+  applicationName: activeAgentConfig.name,
+  authors: [{ name: "SecuryBlack", url: "https://securyblack.com" }],
+  publisher: "SecuryBlack",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
 };
 
@@ -52,6 +56,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-[#09090b] dark:text-zinc-100 flex flex-col justify-between selection:bg-[var(--agent-primary)] selection:text-zinc-950">
         {children}
+        <Analytics />
       </body>
     </html>
   );
